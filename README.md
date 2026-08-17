@@ -2,6 +2,9 @@
 
 > Discover your musical alter-ego! **MusicSoul** is an interactive full-stack web application that connects users with iconic musical and cinematic characters based on their personality, energy, and rhythm preferences.
 
+[![Vercel Deployment](https://img.shields.io/badge/Vercel-Live_Demo-black?style=for-the-badge&logo=vercel)](https://music-soul-murex.vercel.app)
+**Live Demo:** [https://music-soul-murex.vercel.app](https://music-soul-murex.vercel.app)
+
 ---
 
 ## 🌟 Overview
