@@ -1,7 +1,7 @@
 import { CHARACTERS } from '../data/characters';
 import { INITIAL_LEADERBOARD } from '../data/leaderboard';
 
-const API_BASE_URL = 'http://127.0.0.1:3001/api';
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || '/api';
 
 export async function fetchCharacters(origin = 'All') {
   try {
