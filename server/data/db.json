@@ -1,0 +1,69 @@
+{
+  "leaderboard": [
+    {
+      "id": "lb-1787003479821",
+      "username": "SonicPro2026",
+      "icon": "Music",
+      "topMatch": "Jordan Nandan (Rockstar)",
+      "score": 9990,
+      "badges": 15,
+      "createdAt": "2026-08-17T21:51:19.821Z"
+    },
+    {
+      "id": "lb-1",
+      "rank": 1,
+      "username": "MusicNerd42",
+      "icon": "Guitar",
+      "topMatch": "Jordan Nandan (Rockstar)",
+      "score": 9850,
+      "badges": 12,
+      "badgeColor": "amber",
+      "createdAt": "2026-08-15T12:00:00Z"
+    },
+    {
+      "id": "lb-2",
+      "rank": 2,
+      "username": "BollyBeats",
+      "icon": "Mic",
+      "topMatch": "Miles Morales (Spider-Man)",
+      "score": 9200,
+      "badges": 10,
+      "badgeColor": "silver",
+      "createdAt": "2026-08-16T14:30:00Z"
+    },
+    {
+      "id": "lb-3",
+      "rank": 3,
+      "username": "CosmicVibes",
+      "icon": "Rocket",
+      "topMatch": "Darth Vader",
+      "score": 8750,
+      "badges": 9,
+      "badgeColor": "bronze",
+      "createdAt": "2026-08-17T09:15:00Z"
+    },
+    {
+      "id": "lb-4",
+      "rank": 4,
+      "username": "SoulfulSinger",
+      "icon": "Music",
+      "topMatch": "Sebastian Wilder (La La Land)",
+      "score": 8100,
+      "badges": 8,
+      "badgeColor": "dark",
+      "createdAt": "2026-08-17T18:20:00Z"
+    },
+    {
+      "id": "lb-5",
+      "rank": 5,
+      "username": "DarkMelody",
+      "icon": "Piano",
+      "topMatch": "Kabir Singh",
+      "score": 7600,
+      "badges": 7,
+      "badgeColor": "dark",
+      "createdAt": "2026-08-18T01:05:00Z"
+    }
+  ],
+  "userMatches": []
+}
